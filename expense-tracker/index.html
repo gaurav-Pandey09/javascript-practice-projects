@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense tracker</title>
+    <script src="./script.js"></script>
+</head>
+
+<body>
+    <div>
+        <h1>Expense Tracker</h1>
+        <div>
+            <h2>Total Expenses: sum number</h2>
+            <h2>Add New Expenses</h2>
+            <form id="expense-form">
+                <label for="description">Description:</label>
+                <input type="text" id="description">
+                <label for="amount"> Amount:</label>
+                <input type="number" name="amount" id="amount">
+                <label for="date">Date:</label>
+                <input type="date" name="" id="">
+                <input type="button" value="Add Expense">
+            </form>
+        </div>
+
+        <div>
+            <h2>Filters</h2>
+            <label for="filter">Category:</label>
+            <select name="filter" id="filter">
+                <option value="food">Food</option>
+                <option value="transport">Transport</option>
+            </select>
+            <label for="search">Search:</label>
+            <select name="search" id="search">
+                <option value="food">Food</option>
+                <option value="transport">Transport</option>
+            </select>
+        </div>
+
+        <div>
+            <h2>Expenses</h2>
+            <table>
+                <thead>
+                    <tr>
+                        Description
+                    </tr>
+                    <tr>
+                        Category
+                    </tr>
+                    <tr>
+                        Dates
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Lunch</td>
+                        <td>date</td>
+                        <td>30</td>
+                    </tr>
+                    <tr>
+                        <td>Transport</td>
+                        <td>date</td>
+                        <td>3-500</td>
+                    </tr>
+                </tbody>
+            </table>
+            <button>Edit</button>
+            <button>Delete</button>
+        </div>
+    </div>
+</body>
+
+</html>
