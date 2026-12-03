@@ -17,12 +17,13 @@ const expenses = [
     }
 ];
 
-const form = document.querySelector("#expense-form");
+const form = document.querySelector('#expense-form');
 
-form.addEventListener("submit", function(event) {
+form.addEventListener('submit', (event) => {
     event.preventDefault();
-
-    console.log("Form submitted");
+    console.log('Form submitted');
+    console.log('Event', event)
+    console.log('Event', event.target[0].innerText)
 });
 
 console.log('hello');

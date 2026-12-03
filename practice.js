@@ -15,7 +15,7 @@ function greet() {
         console.log(`${globalScope}, ${functionScope}, ${blockScope}`);
     }
     console.log('Inside the function');
-    console.log(`${globalScope}, ${functionScope}`);
+    console.log(`${globalScope}, ${functionScope}`);Interview practice / DSA : 45 minutes
 }
 
 console.log('Outside the function');
